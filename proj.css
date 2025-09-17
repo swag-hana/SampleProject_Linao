@@ -1,0 +1,130 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../midtermproj/Montserrat-VariableFont_wght.ttf') format(truetype);
+}
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat';
+}
+.container{
+  width: 100%;
+  height: 100vh;
+  background-image: url(images/navy-blue-smoky-art-abstract-background.jpg);
+  background-position: center;
+  background-size: cover;
+  box-sizing: border-box;
+  text-align: center;
+  padding-left: 8%;
+  padding-right: 8%;
+}
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  text-align: right;
+  padding-top: 50px;
+  padding-left: 8%;
+  padding-right: 8%;
+  padding-bottom: 40px;
+}
+.logo{
+  color: white;
+  font-size: 23px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+span{
+  color: #7393B3;
+  font-weight: bold;
+}
+nav ul li{
+  list-style: none;
+  display: inline-block;
+  margin-left: 60px;
+}
+nav ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  text-align: right;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+nav ul li a:hover{
+  color: #7393B3;
+  cursor: pointer;
+  transition-delay: 0.01s;
+}
+.page{
+  width: 100%;
+  padding: 0px;
+}
+.front{
+  text-align: top;
+  text-align: center;
+  flex-basis: 50%;
+  margin-bottom: 50%;
+}
+.title h2{
+  color: white;
+  font-size: 75px;
+  width: 1130px;
+  margin: auto;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.boxes{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+.three{
+  height: 365px;
+  width: 335px;
+  padding: 20px 35px;
+  background: #191919;
+  border-radius: 20px;
+  margin: 15px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+#images{
+  height: 100px;
+  width: 100px;
+  display: block;
+  text-align: center;
+  margin: 25px 0px;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+h5{
+  color: white;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+.para p{
+  color: #7393B3;
+  font-size: 16px;
+  line-height: 27px;
+  margin-bottom: 25px;
+}
+.button{
+  background-color: #7393B3;
+  color: white;
+  text-decoration: none;
+  border: 2px solid transparent;
+  font-weight: bold;
+  padding: 9px 22px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+.button:hover{
+  background-color: transparent;
+  border: 2px solid #7393B3;
+  cursor: pointer;
+}
